@@ -1,0 +1,10 @@
+# Git ignore
+
+build/
+.dart_tool/
+.packages
+.pub/
+.idea/
+.vscode/
+*.iml
+**/generated_plugin_registrant.dart

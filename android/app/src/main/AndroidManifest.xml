@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.hard_sleep">
+
+    <!-- Permissions: SCHEDULE_EXACT_ALARM enables exact alarm scheduling on Android 12+ -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:label="Hard Sleep"
+        android:icon="@mipmap/ic_launcher">
+
+        <!-- The app will use a foreground service / notification for alarm persistence when scheduled. -->
+
+        <!-- NOTE: Do NOT add permissions or behaviour that block user safety (power menu, volume keys, or forced disable of keyguard).
+             If you consider adding SYSTEM_ALERT_WINDOW or other sensitive permissions, be aware these require explicit consent and may cause Play Store review issues.
+        -->
+
+    </application>
+</manifest>
